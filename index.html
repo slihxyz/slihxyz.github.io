@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mouss - Portofolio</title>
+<meta name="description" content="Portofolio dan dokumentasi pekerjaan Nama Kamu, Full-Stack Developer.">
+<link rel="icon" href="assets/Logo(mm).png" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ambient background -->
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow bg-glow--a" aria-hidden="true"></div>
+<div class="bg-glow bg-glow--b" aria-hidden="true"></div>
+
+<!-- ===== NAV ===== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__brand">
+      <span class="nav__brand-bracket">&lt;</span>Muhamad Muslih<span class="nav__brand-bracket">/&gt;</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#tentang" data-nav>Tentang</a>
+      <a href="#pengalaman" data-nav>Pengalaman</a>
+      <a href="#proyek" data-nav>Dokumentasi</a>
+      <a href="#skill" data-nav>Skill</a>
+      <a href="#sertifikasi" data-nav>Sertifikasi</a>
+      <a href="#kontak" data-nav>Kontak</a>
+    </nav>
+    <a href="#kontak" class="nav__cta">Hubungi Saya</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="tentang">
+    <div class="hero__inner">
+      <div class="hero__text">
+        <p class="eyebrow"><span class="dot"></span> Tentang Saya </p>
+        <h1 class="hero__title">
+          Halo, saya <span class="grad-text">Muhamad Muslih</span><br>
+        <span class="type-target" id="typeTarget">Network Engineer</span><span class="cursor">_</span>
+        </h1>
+        <p class="hero__desc">
+          Network Engineer bukan hanya mengonfigurasi perangkat, tetapi memastikan setiap koneksi berjalan dengan optimal.
+        </p>
+        <div class="hero__actions">
+          <a href="#proyek" class="btn btn--primary">Lihat Proyek</a>
+          <a href="assets/CV-Mouss.pdf" class="btn btn--ghost" download>Unduh CV</a>
+        </div>
+      </div>
+
+      <div class="terminal" role="img" aria-label="Jendela terminal berisi ringkasan profil">
+        <div class="terminal__bar">
+          <span class="terminal__dot terminal__dot--r"></span>
+          <span class="terminal__dot terminal__dot--y"></span>
+          <span class="terminal__dot terminal__dot--g"></span>
+          <span class="terminal__title">profil.sh</span>
+        </div>
+        <div class="terminal__body" id="terminalBody">
+          <p><span class="prompt">$</span> whoami</p>
+          <p class="out">Muhamad_Muslih — Network_Engineer</p>
+          <p><span class="prompt">$</span> cat lokasi.txt</p>
+          <p class="out">Indonesia · Jawa_Barat</p>
+          <p><span class="prompt">$</span> cat fokus.txt</p>
+          <p class="out">Networking</p>
+          <p><span class="prompt">$</span> <span class="blink">▌</span></p>
+        </div>
+      </div>
+    </div>
+    <a href="#pengalaman" class="scroll-hint" aria-label="Gulir ke bawah">
+      <span></span>
+      <svg width="14" height="20" viewBox="0 0 14 20"><path d="M7 1v16M1 11l6 6 6-6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </section>
+
+  <div class="trace" aria-hidden="true"></div>
+
+  <!-- ===== PENGALAMAN ===== -->
+  <section class="section" id="pengalaman">
+    <div class="section__head reveal">
+      <p class="eyebrow"><span class="dot"></span>Pengalaman</p>
+      <h2 class="section__title"></h2>
+      <p class="section__sub"></p>
+    </div>
+
+    <ol class="timeline">
+      <li class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <p class="timeline__period">Februari 2026 — Sekarang</p>
+          <h3 class="timeline__role">Technical Support - On-Site <span class="timeline__company">@ Maxindo Mitra Solusi</span></h3>
+          <p class="timeline__desc">
+          Menangani implementasi, konfigurasi, pemeliharaan, dan troubleshooting 
+          infrastruktur jaringan untuk memastikan layanan tetap stabil dan optimal.
+          </p>
+          <ul class="timeline__tags">
+            <li>MikroTik</li><li>Cisco</li><li>Ruijie</li><li>Ubiquiti</li><li>H3C</li><li>Huawei</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="timeline__item reveal">
+        <div class="timeline__dot"></div>
+        <div class="timeline__card">
+          <p class="timeline__period">Agustus 2025 - November 2026</p>
+          <h3 class="timeline__role">Engineer - On-Site <span class="timeline__company">@ PT RackH Lintas Asia</span></h3>
+          <p class="timeline__desc">
+            Menangani setup dan instalasi server sesuai kebutuhan customer, termasuk instalasi OS 
+            hingga server siap diakses. B6ertanggung jawab melakukan pemasangan kabel saat proses 
+            interkoneksi dengan pihak lain di Data Center.
+          </p>
+          <ul class="timeline__tags">
+            <li>MikroTik</li><li>Huawei</li><li>Cabling</li><li>Interkoneksi</li><li>Ubuntu</li><li>Data Center</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <div class="trace" aria-hidden="true"></div>
+
+  <!-- ===== PROYEK ===== -->
+  <section class="section" id="proyek">
+    <div class="section__head reveal">
+      <span class="section__index"></span>
+      <p class="eyebrow"><span class="dot"></span> Dokumentasi </p>
+      <h2 class="section__title"></h2>
+      <p class="section__sub"></p>
+    </div>
+
+    <div class="grid grid--projects">
+      <article class="card card--project reveal">
+        <div class="card__media">
+          <img src="assets/TOPOLOGY PBM.png" alt="Tangkapan layar Proyek Satu" loading="lazy">
+        </div>
+        <div class="card__body">
+          <p class="card__eyebrow"></p>
+          <h3 class="card__title">Instalasi Jaringan di PT. PBM Sarana Bandar Nasional</h3>
+          <p class="card__desc">Mengimplementasikan infrastruktur jaringan untuk tiga gedung dengan segmentasi VLAN, konfigurasi QoS, firewall, 
+          serta SSID terpisah pada setiap ruangan guna meningkatkan keamanan, performa, dan kemudahan pengelolaan jaringan.</p>
+          <ul class="card__tags">
+            <li>MikroTik</li><li>Ruijie</li><li>Cabling</li>
+          </ul>
+          <div class="card__links">
+            <a href="assets/TOPOLOGY PBM.png" class="link-arrow">Lihat dokumentasi →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card--project reveal">
+        <div class="card__media">
+          <img src="assets/ftth.jpg" alt="Tangkapan layar Proyek Dua" loading="lazy">
+        </div>
+        <div class="card__body">
+          <p class="card__eyebrow"></p>
+          <h3 class="card__title">Fiber To The Home</h3>
+          <p class="card__desc">Melakukan instalasi layanan FTTH (Fiber To The Home) untuk pelanggan rumahan, mulai dari penarikan kabel fiber, 
+          terminasi, konfigurasi perangkat, hingga memastikan konektivitas internet berjalan optimal.</p>
+          <ul class="card__tags">
+            <li>Fiber Optic</li><li>ONT</li>
+          </ul>
+          <div class="card__links">
+            <a href="https://drive.google.com/drive/folders/1_s9VOqkWI1HB5AoWuYJ8ov8WEIfdEJ1p" class="link-arrow">Lihat dokumentasi →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card card--project reveal">
+        <div class="card__media">
+          <img src="assets/mikrotik.webp" alt="Tangkapan layar Proyek Tiga" loading="lazy">
+        </div>
+        <div class="card__body">
+          <p class="card__eyebrow"></p>
+          <h3 class="card__title">Konfigurasi Dasar MikroTik</h3>
+          <p class="card__desc">Kumpulan tutorial MikroTik yang membahas konfigurasi jaringan mulai dari dasar hingga tingkat lanjut, 
+            disertai studi kasus yang dapat langsung diterapkan di lingkungan nyata.</p>
+          <ul class="card__tags">
+            <li>MikroTik</li>
+          </ul>
+          <div class="card__links">
+            <a href="https://drive.google.com/drive/folders/1Fwo9r9Cudv_0gKaX7k-Oojp2abddW-48" class="link-arrow">Lihat dokumentasi →</a>
+          </div>
+        </div>
+      </article>
+      
+    
+    </div>
+  </section>
+
+  <div class="trace" aria-hidden="true"></div>
+  
+
+  <!-- ===== SKILL ===== -->
+  <section class="section" id="skill">
+    <div class="section__head reveal">
+      <span class="section__index"></span>
+      <p class="eyebrow"><span class="dot"></span> Skill </p>
+      <h2 class="section__title"></h2>
+      <p class="section__sub"></p>
+    </div>
+
+    <div class="skillmap reveal">
+      <svg class="skillmap__lines" viewBox="0 0 800 360" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="400" y1="180" x2="150" y2="70"></line>
+        <line x1="400" y1="180" x2="400" y2="40"></line>
+        <line x1="400" y1="180" x2="650" y2="70"></line>
+        <line x1="400" y1="180" x2="130" y2="230"></line>
+        <line x1="400" y1="180" x2="400" y2="320"></line>
+        <line x1="400" y1="180" x2="670" y2="230"></line>
+        <line x1="400" y1="180" x2="250" y2="310"></line>
+        <line x1="400" y1="180" x2="550" y2="310"></line>
+        <line x1="400" y1="180" x2="60" y2="145"></line>
+      </svg>
+
+      <div class="skillmap__node skillmap__node--core">Network Engineer</div>
+
+      <div class="skillmap__node" style="left:18.75%; top:19.4%;">MikroTik</div>
+      <div class="skillmap__node" style="left:50%; top:11.1%;">Routing</div>
+      <div class="skillmap__node" style="left:81.25%; top:19.4%;">Cisco</div>
+      <div class="skillmap__node" style="left:16.25%; top:63.9%;">VPN</div>
+      <div class="skillmap__node" style="left:50%; top:88.9%;">Wireless</div>
+      <div class="skillmap__node" style="left:83.75%; top:63.9%;">TCP/IP</div>
+      <div class="skillmap__node" style="left:31.25%; top:86.1%;">Switching</div>
+      <div class="skillmap__node" style="left:68.75%; top:86.1%;">Firewall</div>
+      <div class="skillmap__node" style="left:9.80%; top:42.12%;">QoS</div>
+    </div>
+
+    <div class="skill-groups">
+      <div class="skill-group reveal">
+        <h3>Routing</h3>
+        <p>OSPF - BGP - Static Route</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>MikroTik</h3>
+        <p>RouterOS - Queue - Firewall</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Cisco</h3>
+        <p>Router - Switch - IOS</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Firewall</h3>
+        <p>NAT - Filter Rules - Mangle - Port Forwarding</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>VPN</h3>
+        <p>PPTP - L2TP</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Wireless</h3>
+        <p>PTP - PTMP - Roaming</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Switching</h3>
+        <p>VLAN - Access List - STP - LACP</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>TCP/IP</h3>
+        <p>Subnetting - VLSM - IP Addressing - DNS - DHCP</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>QoS</h3>
+        <p>Queue - Cake - PCQ</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="trace" aria-hidden="true"></div>
+
+  <!-- ===== SERTIFIKASI ===== -->
+  <section class="section" id="sertifikasi">
+    <div class="section__head reveal">
+      <span class="section__index"></span>
+      <h2 class="section__title"></h2>
+      <p class="eyebrow"><span class="dot"></span>Sertifikasi</p>
+      <p class="section__sub"></p>
+    </div>
+
+    <div class="grid grid--certs">
+      <article class="card card--cert reveal">
+        <div class="card__media card__media--cert">
+          <img src="assets/MTCNA_page-0001.jpg" alt="Sertifikat Satu" loading="lazy">
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">MikroTik Certified Network Associate</h3>
+          <p class="card__desc">MikroTik · 2025</p>
+          <a href="assets/MTCNA_page-0001.jpg" class="link-arrow">Lihat Sertifikat →</a>
+        </div>
+      </article>
+
+      <article class="card card--cert reveal">
+        <div class="card__media card__media--cert">
+          <img src="assets/Badge Networking Basic_page-0001.jpg" alt="Sertifikat Dua" loading="lazy">
+        </div>
+        <div class="card__body">
+          <h3 class="card__title">Networking Basic</h3>
+          <p class="card__desc">Network Academy · 2025</p>
+          <a href="assets/Badge Networking Basic_page-0001.jpg" class="link-arrow">Lihat Sertifikat →</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div class="trace" aria-hidden="true"></div>
+
+  <!-- ===== KONTAK ===== -->
+  <section class="section section--contact" id="kontak">
+    <div class="contact reveal">
+      <span class="section__index">Kontak</span>
+      <h2 class="contact__title"></h2>
+      <p class="contact__desc">
+        Terima kasih sudah mampir. Kalau ingin terhubung atau berdiskusi lebih lanjut, 
+        langsung aja hubungi saya lewat media sosial di bawah.
+      </p>
+      <a href="mailto:nama@email.com" class="btn btn--primary btn--lg">muhamadmuslih531@gmail.com</a>
+
+      <div class="social">
+        <a href="#" class="social__link" aria-label="GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.16 1.18a10.9 10.9 0 0 1 5.75 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.73.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12c0-6.35-5.15-11.5-11.5-11.5Z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/slihhh/" class="social__link" aria-label="LinkedIn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/muhamadmuslih31?igsh=Y2x3Zng3aWJwc2lv" class="social__link" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07ZM12 0C8.74 0 8.33.01 7.05.07c-1.28.06-2.15.26-2.91.56a5.9 5.9 0 0 0-2.13 1.39A5.9 5.9 0 0 0 .62 4.14c-.3.76-.5 1.63-.56 2.91C0 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.28.26 2.15.56 2.91.31.79.72 1.46 1.39 2.13a5.9 5.9 0 0 0 2.13 1.39c.76.3 1.63.5 2.91.56C8.33 24 8.74 24 12 24s3.67-.01 4.95-.07c1.28-.06 2.15-.26 2.91-.56a5.9 5.9 0 0 0 2.13-1.39 5.9 5.9 0 0 0 1.39-2.13c.3-.76.5-1.63.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.28-.26-2.15-.56-2.91a5.9 5.9 0 0 0-1.39-2.13A5.9 5.9 0 0 0 19.86.63c-.76-.3-1.63-.5-2.91-.56C15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84Zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.41-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Muhamad Muslih All rights reserved.</p>
+  <button class="to-top" id="toTop" aria-label="Kembali ke atas">↑</button>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
